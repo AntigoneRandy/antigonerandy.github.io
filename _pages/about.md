@@ -76,7 +76,7 @@ My research centers on **responsible (multimodal) generative models**, i.e., the
 
 $^\dagger$: equal contribution
 
-- All Roads Lead to Rome: Unified Concept Erasure for Diffusion Models via Activation Subspace Analysis and Intervention   
+- [All Roads Lead to Rome: Unified Concept Erasure for Diffusion Models via Activation Subspace Analysis and Intervention]()   
 **Boheng Li**, Ziyan Wang, Yiming Li, Ming Wu, Michael Heinrich, Yonggang Wen, Tianwei Zhang   
 *The USENIX Security Symposium (USENIX Security), 2027*
 
