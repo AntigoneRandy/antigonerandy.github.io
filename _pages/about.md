@@ -29,6 +29,7 @@ My research centers on **responsible (multimodal) generative models**, i.e., the
 
 <div style="max-height: 250px; overflow-y: auto;">
 <ul>
+  <li><em>2026.12:</em> 🎉 One paper is accepted by USENIX Security 2027.</li>
   <li><em>2026.11:</em> 🏆 I received the <b>Top Reviewer Award</b> (81/861 PC members) from <a href="https://www.sigsac.org/ccs/CCS2026/program/awards.html">ACM CCS 2026</a>!</li>
   <li><em>2026.10:</em> 📄 Our paper <a href="https://arxiv.org/abs/2610.13333">LETHE</a> on defending against unauthorized image-to-video generation, together with the <a href="https://arxiv.org/abs/2610.13733">technical report</a> of our LifeGenIP champion first-place solution KVeil, is now available on arXiv!</li>
   <li><em>2026.08:</em> 🏆 Our team KVeil won the <b>🏅 Champion (1st Place)</b> in <b>both</b> the preliminary and final phases of the <a href="https://lifegenip.cc/competition">LifeGenIP Challenge: Unlearnable Videos against Diffusion-based Customization</a> @ ECCV 2026! Check out our <a href="https://arxiv.org/abs/2610.13733">technical report</a> and <a href="https://arxiv.org/abs/2610.13333">paper</a>!</li>
@@ -74,6 +75,10 @@ My research centers on **responsible (multimodal) generative models**, i.e., the
 # 📝 Selected Publications / Preprints
 
 $^\dagger$: equal contribution
+
+- All Roads Lead to Rome: Unified Concept Erasure for Diffusion Models via Activation Subspace Analysis and Intervention   
+**Boheng Li**, Ziyan Wang, Yiming Li, Ming Wu, Michael Heinrich, Yonggang Wen, Tianwei Zhang   
+*The USENIX Security Symposium (USENIX Security), 2027*
 
 - [LETHE: Defending against Unauthorized Image-to-Video Generation via Value Diversity Collapse](https://arxiv.org/abs/2610.13333)   
 **Boheng Li**, Yueming Xing, Yiming Li, Jie Zhang, Tianwei Zhang   
