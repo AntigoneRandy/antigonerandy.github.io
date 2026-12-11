@@ -29,6 +29,7 @@ My research centers on **responsible (multimodal) generative models**, i.e., the
 
 <div style="max-height: 250px; overflow-y: auto;">
 <ul>
+  <li><em>2026.12:</em> 📝 I am invited to serve as the Program Committee for CCS 2027.</li>
   <li><em>2026.12:</em> 🎉 One paper is accepted by USENIX Security 2027.</li>
   <li><em>2026.11:</em> 🏆 I received the <b>Top Reviewer Award</b> (81/861 PC members) from <a href="https://www.sigsac.org/ccs/CCS2026/program/awards.html">ACM CCS 2026</a>!</li>
   <li><em>2026.10:</em> 📄 Our paper <a href="https://arxiv.org/abs/2610.13333">LETHE</a> on defending against unauthorized image-to-video generation, together with the <a href="https://arxiv.org/abs/2610.13733">technical report</a> of our LifeGenIP champion first-place solution KVeil, is now available on arXiv!</li>
@@ -202,7 +203,7 @@ Dongyu Yao, **Boheng Li**$^\*$
 ## Academic Services
 
 ### Program & Evaluation Committee
-- Program Committee, The ACM Conference on Computer and Communications Security (CCS), 2026.
+- Program Committee, The ACM Conference on Computer and Communications Security (CCS), 2026, 2027.
 - Program Committee, IEEE European Symposium on Security and Privacy (EuroS&P), 2026.
 - Program Committee, IEEE Conference on Secure and Trustworthy Machine Learning (SaTML), 2026, 2027.
 - Program Committee, The IEEE Annual Computer Security Applications Conference (ACSAC), 2026.
