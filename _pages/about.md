@@ -8,13 +8,6 @@ redirect_from:
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
 <span class='anchor' id='about-me'></span>
 
 Hi there 👋👋 !
@@ -29,6 +22,7 @@ My research centers on **responsible (multimodal) generative models**, i.e., the
 
 <div style="max-height: 250px; overflow-y: auto;">
 <ul>
+  <li><em>2026.12:</em> 🎉 Our paper <a href="https://arxiv.org/abs/2610.13333">LETHE</a> has been accepted at ICLR 2027!</li>
   <li><em>2026.12:</em> 📝 I am invited to serve as the Program Committee for CCS 2027.</li>
   <li><em>2026.12:</em> 🎉 One paper is accepted by USENIX Security 2027.</li>
   <li><em>2026.11:</em> 🏆 I received the <b>Top Reviewer Award</b> (81/861 PC members) from <a href="https://www.sigsac.org/ccs/CCS2026/program/awards.html">ACM CCS 2026</a>!</li>
@@ -74,6 +68,7 @@ My research centers on **responsible (multimodal) generative models**, i.e., the
 
 
 # 📝 Selected Publications / Preprints
+{: id="-publications"}
 
 $^\dagger$: equal contribution
 
@@ -83,7 +78,7 @@ $^\dagger$: equal contribution
 
 - [LETHE: Defending against Unauthorized Image-to-Video Generation via Value Diversity Collapse](https://arxiv.org/abs/2610.13333)   
 **Boheng Li**, Yueming Xing, Yiming Li, Jie Zhang, Tianwei Zhang   
-*arXiv preprint, 2026*
+*The International Conference on Learning Representations (ICLR), 2027*
 
 - [KVeil: First-Place Solution to ECCV 2026 LifeGenIP Challenge on Unlearnable Videos](https://arxiv.org/abs/2610.13733)   
 **Boheng Li**, Yueming Xing, Yiming Li, Jie Zhang, Han Qiu, Tianwei Zhang   
